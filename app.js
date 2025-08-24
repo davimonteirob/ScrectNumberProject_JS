@@ -31,6 +31,6 @@ let palavraTentativa = tentativas > 1 ? `tentativas` : `tentativa`;
  alert(`Você descobriu o numero secreto  com ${tentativas} ${palavraTentativa}.`);
 
 
-
+//tesntando commit interface vs code
 
 
